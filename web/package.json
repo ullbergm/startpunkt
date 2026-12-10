@@ -10,7 +10,7 @@
     "test:browser": "playwright test"
   },
   "dependencies": {
-    "@fontsource/caveat": "5.3.0",
+    "@fontsource/caveat": "5.3.1",
     "@preact/signals": "2.11.4",
     "preact": "11.3.0"
   },
