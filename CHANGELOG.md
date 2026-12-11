@@ -1,5 +1,32 @@
 # Changelog
 
+## [5.8.0](https://github.com/ullbergm/startpunkt/compare/v5.7.0...v5.8.0) (2026-12-11)
+
+
+### Features
+
+* **github-action:** update actions/upload-artifact action to v7.0.2 ([#973](https://github.com/ullbergm/startpunkt/issues/973)) ([c6e99ac](https://github.com/ullbergm/startpunkt/commit/c6e99ac78961fb58c6124f181972b80cb7bd872c))
+* **js:** update all minor/patch version npm ([#984](https://github.com/ullbergm/startpunkt/issues/984)) ([e88a222](https://github.com/ullbergm/startpunkt/commit/e88a222f19d8638fbbe82a3442978edbc5530213))
+* **js:** update all minor/patch version npm ([#985](https://github.com/ullbergm/startpunkt/issues/985)) ([bec39c3](https://github.com/ullbergm/startpunkt/commit/bec39c3ef9d66aa484aad227d61a000e771482b1))
+* **js:** update daisyui to 5.8.0 ([#975](https://github.com/ullbergm/startpunkt/issues/975)) ([a43db1a](https://github.com/ullbergm/startpunkt/commit/a43db1a8e37d28702ad954bd25dee52ed7ff099f))
+* **js:** update preact to 11.3.0 ([#986](https://github.com/ullbergm/startpunkt/issues/986)) ([719ebcb](https://github.com/ullbergm/startpunkt/commit/719ebcbef393ddd3c8890f3d2bde7651fe8313d7))
+
+
+### Bug Fixes
+
+* **github-action:** update googleapis/release-please-action action to v5.0.1 ([86bac6e](https://github.com/ullbergm/startpunkt/commit/86bac6e11153349ecbd34ecb8418b86fdf31fb5b))
+* **github-action:** update googleapis/release-please-action action to v5.0.2 ([70b8963](https://github.com/ullbergm/startpunkt/commit/70b896301b712f5250bcf06da3dccc2cd97b149f))
+* **go:** update kubernetes monorepo to v0.37.3 ([#982](https://github.com/ullbergm/startpunkt/issues/982)) ([e2a6289](https://github.com/ullbergm/startpunkt/commit/e2a62893ab4d8f93ae92f0aed9c1f5dcb5d5b59f))
+* **go:** update kubernetes monorepo to v0.37.4 ([#987](https://github.com/ullbergm/startpunkt/issues/987)) ([3d19387](https://github.com/ullbergm/startpunkt/commit/3d1938739feab750d6629edd267c85b74431c043))
+* **go:** update module cel.dev/cel-go to v0.33.4 ([#977](https://github.com/ullbergm/startpunkt/issues/977)) ([dfa2139](https://github.com/ullbergm/startpunkt/commit/dfa2139ee788fc8596ddadf37e941373cde97249))
+* **js:** update @fontsource/caveat to 5.3.1 ([#988](https://github.com/ullbergm/startpunkt/issues/988)) ([825df16](https://github.com/ullbergm/startpunkt/commit/825df16921c6a524cf87f5cc0d89249bab852486))
+* **js:** update daisyui to 5.8.1 ([#978](https://github.com/ullbergm/startpunkt/issues/978)) ([99eceee](https://github.com/ullbergm/startpunkt/commit/99eceee3c56196d81b3c591a12547c868f073651))
+* **js:** update daisyui to 5.8.2 ([#981](https://github.com/ullbergm/startpunkt/issues/981)) ([4796a3b](https://github.com/ullbergm/startpunkt/commit/4796a3bcd2fd9a8948e94a25d40abe0a4e50db00))
+* **js:** update jsdom to 31.0.1 ([#976](https://github.com/ullbergm/startpunkt/issues/976)) ([7eff17b](https://github.com/ullbergm/startpunkt/commit/7eff17bc3c8e0606d78b1fe3ebf6d5cd2b667868))
+* **js:** update vite to 8.4.2 ([#989](https://github.com/ullbergm/startpunkt/issues/989)) ([416e0f7](https://github.com/ullbergm/startpunkt/commit/416e0f7c6a8adcff191de1ffec6d92b1134e0da9))
+* **js:** update vitest to 5.1.1 ([#979](https://github.com/ullbergm/startpunkt/issues/979)) ([b36f8f5](https://github.com/ullbergm/startpunkt/commit/b36f8f5d0024636bf5845f7af5084a9d97d620ee))
+* **js:** update vitest to 5.1.2 ([#983](https://github.com/ullbergm/startpunkt/issues/983)) ([23787c8](https://github.com/ullbergm/startpunkt/commit/23787c8219e4bff3d0cea5c6f72400c1cd03a61d))
+
 ## [5.7.0](https://github.com/ullbergm/startpunkt/compare/v5.6.0...v5.7.0) (2026-11-14)
 
 
