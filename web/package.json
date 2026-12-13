@@ -11,7 +11,7 @@
   },
   "dependencies": {
     "@fontsource/caveat": "5.3.1",
-    "@preact/signals": "2.11.4",
+    "@preact/signals": "2.12.0",
     "preact": "11.3.0"
   },
   "devDependencies": {
@@ -20,7 +20,7 @@
     "@tailwindcss/vite": "4.3.5",
     "@testing-library/preact": "3.2.6",
     "daisyui": "5.8.3",
-    "jsdom": "31.0.1",
+    "jsdom": "31.1.0",
     "tailwindcss": "4.3.5",
     "typescript": "7.0.2",
     "vite": "8.4.2",
